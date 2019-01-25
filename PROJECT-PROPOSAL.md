@@ -1,9 +1,26 @@
-Prior to beginning work on your software system, you will write a proposal describing the system you intend to build. This proposal is not intended to present a set of requirements; rather, you can think of it as a document presenting a feasibility case for your system.
+# Overview
+	The system that we (CDT) intend to build is a GPS tracker with an IOS mobile application. The basic functionality of this project can be broken down into three major portions:
+The first portion would include the hardware side. This can be achieved by getting a 3D printer provided by UK to build a housing unit to hold a computer chip (possibly Arduino), the power supply can be augmented with a cigarette lighter USB port charger, this will transmit the needed GPS. 
+The second component would include the GPS software to track the transmitter and provide the needed data. 
+The third component is the IOS application itself. This would have to have a custom build that would include either Firebase or SQLite database to hold the data received from the tracker. As well as utilizing MapKit in our application to have a visual demonstration of this real time GPS tracking
 
-Your proposal should contain the following:
+# Technologies
+The following technologies will be necessary for our group to complete the project:
 
-An overview of the system that you intend to build, describing at a high level what functionality it will provide, and to what user base.
+_Hardware_
+* Arduino computer chip
+* 3D printer
+* Access to an iOS device
 
-A brief discussion of the technologies required (i.e., languages, development tools, testing tools, system/hardware support) to create and test the system. You do not need to provide details on the testing part -- we will learn several testing techniques and tools in this course. You can decide how to test your system later. 
+_Software_
+* Swift programming language
+* xCode IDE
+* Arduino software
+* GPS tracking web service
+* MapKit for iOS
+* Firebase/SQLite Database
 
-A discussion of why you believe that it is feasible, for your team, to build this system, given the course deadlines for iterations that have been presented. This discussion should also discuss the qualifications of your team to build the system, the availability of the necessary technological support, and any foreseeable risks that might jeopardize your team’s ability to complete the required engineering tasks.  
+# Justification
+⅔ of the group members have taken a class on iOS development. We still possess Apple developer accounts and have the necessary tools to implement the GPS functionality using kits available to us.
+A possible risk is having trouble implementing the hardware aspect of the project. Although we believe we can manage it, nobody in the group has extensive experience using an Arduino.
+One group member does not own a Mac, so we will have to communicate well and/or utilize university resources in order to complete the programming requirements.
