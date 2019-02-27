@@ -7,3 +7,5 @@ Iteration 1 Progress - Obtained all hardware necessary for implementation. Began
 Iteration 2 Goals - Implementation of GPS hardware system. Create database. Have a basic UI setup on the app. Establish communications between the hardware, database, and app. 
 
 Iteration 3 Goals - Implementation of MapKit in the app. Fine-tuning of GPS auto-update feature and any other problems that occur. Testing and problem solving of UI bugs, hardware bugs, and database issues.
+
+http://128.163.232.150:8080
