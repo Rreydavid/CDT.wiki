@@ -1,3 +1,26 @@
+# 3/1/2019
+## Meeting Minutes
+The team held a meeting for 1 hour:
+* Team set up google doc's page for faster sharing of resources and documentation
+* Team reviewed hardware progress and obtain any last min items needed
+* Team reviewed methods for communicating data from hardware to the database
+
+## Attributions
+* All team members contributed equally to ideas
+* Trent located resources that can be used for our project 
+* David logged notes from the meeting
+* Conner set up google docs
+
+## Artifacts
+* Team Progress Report on GitHub
+* Team google doc on one drive
+* User S
+
+## Direction
+* Team will become familiar with swift 
+* Team will begin development on Xcode
+
+
 # 2/18/2019
 ## Meeting Minutes
 The team held a meeting for 1 hour:
