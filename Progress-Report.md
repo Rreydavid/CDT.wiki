@@ -14,10 +14,10 @@ The team held a meeting for 1 hour:
 ## Artifacts
 * Team Progress Report on GitHub
 * Team google doc on one drive
-* User S
 
 ## Direction
-* Team will become familiar with swift 
+* Team will become familiar with swift
+* Team will become familiar with model, view, controller architecture 
 * Team will begin development on Xcode
 
 
