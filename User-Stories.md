@@ -23,3 +23,52 @@ Create connection between tracking device and application device
 Priority: 1
 Units (Story Points): 2
 Allow user to set current GPS location as significant, name it and give it a description, and display it on the map
+
+# Iteration 2
+
+### 1. GPS Module
+Priority: 2
+Units (Story Points): 4
+Connect GPS Module to the operating system and ensure it's communicating correctly
+
+### 2. Sync
+Priority: 1
+Units (Story Points): 5
+Create initial 'Sync' storyboard page and populate with fake devices
+
+### 3. Maps
+Priority: 1
+Units (Story Points): 5
+Create initial 'Maps' storyboard page with Satellite and Hybrid views
+
+### 4. COC
+Priority: 1
+Units (Story Points): 5
+Create initial 'COC' storyboard page with options to add new COC with details
+
+### 5. Vitals
+Priority: 1
+Units (Story Points): 5
+Create initial 'Vitals' storyboard page and populate with labels that will contain vitals information
+
+# Iteration 1
+
+### 1. Hardware
+Priority: 1
+Units (Story Points): 3
+Obtain compatible Raspberry Pi and compatible GPS Tracker hardware
+
+### 2. Install OS
+Priority: 1
+Units (Story Points): 6
+Install operating system on Raspberry Pi to enable GPS tracking
+
+### 3. Update Firmware
+Priority: 2
+Units (Story Points): 3
+Update firmware on Raspberry Pi and GPS Module
+
+### 4. Initial Code
+Priority: 1
+Units (Story Points): 4
+Create initial app skeleton. Includes opening launch screen and app delegates
