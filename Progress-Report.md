@@ -1,3 +1,15 @@
+# 3/8/2019
+## Meeting Minutes
+This team held a meeting for 1 hour:
+* Team finalized a general design for the initial layout of the app
+* Team decided on specific features we wanted to have implemented 
+* Team decided on tasks to be completed over Spring Break
+
+## Attributions
+* All members pitched in ideas for the initial design layout
+* Tasks were divided between group members 
+
+
 # 3/1/2019
 ## Meeting Minutes
 The team held a meeting for 1 hour:
