@@ -10,6 +10,7 @@ This team held a meeting for 1 hour:
 * David showed the finished design layout and the Raspberry PI functionality
 * Group decided on future specifications for the app
 * Group decided to add a "Command Center" functionality that updates real-time and tracks frequent locations
+* Group realized the Firebase functionality will no longer be needed with the new direction of the app
 
 # 3/8/2019
 ## Meeting Minutes
