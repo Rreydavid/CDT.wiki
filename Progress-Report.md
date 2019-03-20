@@ -6,7 +6,7 @@ This team held a meeting for 1 hour:
 * Plan for the Iteration 2 meeting were discussed
 
 ## Attributions
-* David showed the design layout and the MapKit integration
+* David showed the finished design layout and the integration of the GPS to the app
 * Group discussed potential of using a bluetooth tracker
 * Group decided to add a "Command Center" functionality that updates real-time and tracks frequent locations
 
