@@ -1,72 +1,18 @@
 1:
-Title: Firebase setup
+Title: GPS Module Startup Script
 Priority: 1
-Units (Story Points): 5
-Set up the firebase database
+Units (Story Points): 6
+Create the startup script in the raspberry pi to run the GPS module
 
 2:
-Title: Firebase implementation
+Title: Live GPS Updates
 Priority: 1
-Units (Story Points): 5
-Integrate the firebase database into iScout
+Units (Story Points): 10
+Allow GPS system to live-update coordinates into the app rather than after-the-fact
 
 3:
-Title: Account Creation 
+Title: Map Feature Implementation
 Priority: 3
-Units (Story Points): 4
-User can create a new account if they don’t have one
-
-4:
-Title: Login
-Priority: 3
-Units (Story Points): 2
-User can log in to an existing account
-
-5:
-Title: Link Device
-Priority: 1
-Units (Story Points): 10
-User can link tracking device to account
-
-6:
-Title: MapKit Integration
-Priority: 1
-Units (Story Points): 8
-MapKit functionality is integrated into iScout
-
-7:
-Title: View Location at Specific Time
-Priority: 3
-Units (Story Points): 10
-User can select time and view tracker’s location at specified time
-
-8:
-Title: View Path Travelled Over Time
-Priority: 3
-Units (Story Points): 10
-User can select time frame and view path travelled by tracker over time
-
-9:
-Title: Play and Pause Button
-Priority: 4
-Units (Story Points): 15
-User can select *play* and *pause* button and view animation of path travelled by
-tracker over specified time frame
-
-10:
-Title: Have GPS tracker communicate with Database
-Priority: 3
-Units (Story Points): 5
-Having the Raspberry PI send Long/Lat to firebase database
-
-11:
-Title: Set up Raspberry PI for GPS transmission
-Priority: 2
 Units (Story Points): 3
-Imaging the Raspberry PI to get all external components talking to each other
+Allow Map to display features from the COC page (icons, paths, etc.)
 
-12:
-Title: Acquire Hardware components for GPS tracker
-Priority: 1
-Units (Story Points): 2
-Ordering of all components needed to have the physical GPS tracker
