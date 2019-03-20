@@ -16,3 +16,14 @@ Priority: 3
 Units (Story Points): 3
 Allow Map to display features from the COC page (icons, paths, etc.)
 
+4:
+Title: Bluetooth Connectivity
+Priority: 1
+Units (Story Points): 6
+Create connection between tracking device and application device
+
+5: 
+Title: Command Operations Center
+Priority: 1
+Units (Story Points): 2
+Allow user to set current GPS location as significant, name it and give it a description, and display it on the map
