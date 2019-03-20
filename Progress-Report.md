@@ -1,3 +1,15 @@
+# 3/18/2019
+## Meeting Minutes
+This team held a meeting for 1 hour:
+* Team reviewed and discussed progress that each member has made
+* GPS functionality was overviewed
+* Plan for the Iteration 2 meeting were discussed
+
+## Attributions
+* David showed the design layout and the MapKit integration
+* Group discussed potential of using a bluetooth tracker
+* Group decided to add a "Command Center" functionality that updates real-time and tracks frequent locations
+
 # 3/8/2019
 ## Meeting Minutes
 This team held a meeting for 1 hour:
