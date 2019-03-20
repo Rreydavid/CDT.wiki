@@ -1,13 +1,14 @@
 # 3/18/2019
 ## Meeting Minutes
 This team held a meeting for 1 hour:
-* Team reviewed and discussed progress that each member has made
+* Team reviewed and discussed potential problems that we might run into
+* Team discussed and decided on changes within the general purpose of the app
 * GPS functionality was overviewed
 * Plan for the Iteration 2 meeting were discussed
 
 ## Attributions
-* David showed the finished design layout and the integration of the GPS to the app
-* Group discussed potential of using a bluetooth tracker
+* David showed the finished design layout and the Raspberry PI functionality
+* Group decided on future specifications for the app
 * Group decided to add a "Command Center" functionality that updates real-time and tracks frequent locations
 
 # 3/8/2019
