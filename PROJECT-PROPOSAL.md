@@ -1,5 +1,5 @@
 # Overview
-The system that we (CDT) intend to build is a GPS tracker with an IOS mobile application. The basic functionality of this project can be broken down into three major portions:
+The system that we (CDT) intend to build is a GPS tracker with an iOS mobile application. The basic functionality of this project can be broken down into three major portions:
 The first portion would include the hardware side. This can be achieved by getting a 3D printer provided by UK to build a housing unit to hold a computer chip (possibly Arduino), the power supply can be augmented with a cigarette lighter USB port charger, this will transmit the needed GPS. 
 The second component would include the GPS software to track the transmitter and provide the needed data. 
 The third component is the IOS application itself. This would have to have a custom build that would include either Firebase or SQLite database to hold the data received from the tracker. As well as utilizing MapKit in our application to have a visual demonstration of this real time GPS tracking.
