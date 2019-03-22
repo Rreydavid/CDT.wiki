@@ -9,5 +9,3 @@ Iteration 2 Goals - Implementation of GPS hardware system. Having GPS hardware s
 Iteration 3 Goals - Fine-tuning of GPS auto-update feature and any other problems that occur. Testing and problem solving of UI bugs, hardware bugs, and bluetooth connectivity.
 
 http://128.163.232.203:8080
-
-https://github.com/trentwoods13/mp2
