@@ -1,3 +1,18 @@
+# 4/5/2019
+## Meeting Minutes
+This team held a meeting for 2 hours:
+* Team discussed the final layout of the app
+* Team decided not to implement the vitals feature as it wasn't possible to do given the time frame and equipment we have
+* Team discussed bugs we found and how to fix them. Delegated the tasks of doing so
+* Team showed problems and features of the layers feature on the map
+
+# 3/25/2019
+## Meeting Minutes
+This team held a meeting for 2 hours:
+* Team decided on the specific user stories that we decided to implement
+* Team discussed what was feasible given the time frame 
+* Team discussed the bluetooth connectivity feature 
+
 # 3/18/2019
 ## Meeting Minutes
 This team held a meeting for 1 hour:
