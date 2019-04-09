@@ -1,4 +1,10 @@
 # Iteration 3
+
+### 1: Medical Center Location Layer
+Priority: 2
+Units: 5
+Create the ability for the user to "drop a pin" and select a location for the medical center
+
 ### 1: GPS Module Startup Script
 Priority: 1
 Units (Story Points): 6
