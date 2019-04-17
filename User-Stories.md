@@ -12,9 +12,9 @@ Priority: 2
 Units: 8
 Create test cases in order to test the UI functionality of the app
 
-### 2: Create ability to pull GPS data from user and use it to set location for specific members
+### 2: Create ability to pull GPS data from user and use it to set locations
 Priority: 3
-Units: 15
+Units: 10
 Must communicate with the device itself and the app
 
 # Iteration 3
