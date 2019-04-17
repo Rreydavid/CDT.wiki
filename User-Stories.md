@@ -12,6 +12,11 @@ Priority: 2
 Units: 8
 Create test cases in order to test the UI functionality of the app
 
+### 2: Create ability to pull GPS data from user and use it to set location for specific members
+Priority: 3
+Units: 15
+Must communicate with the device itself and the app
+
 # Iteration 3
 
 ### 1: Medical Center Location Layer
