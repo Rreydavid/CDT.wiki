@@ -1,3 +1,17 @@
+# Future Iterations
+
+### 1: Sync live GPS data with the app
+Priority: 4
+Units: 20
+Have the ability for different users to be able to get a live look in on where the dogs/other members are
+
+# Final Submission
+
+### 1: Generate useful test cases
+Priority: 2
+Units: 8
+Create test cases in order to test the UI functionality of the app
+
 # Iteration 3
 
 ### 1: Medical Center Location Layer
