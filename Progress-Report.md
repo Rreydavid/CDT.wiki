@@ -1,3 +1,17 @@
+# 4/17/2019
+## Meeting Minutes
+This team held a meeting for 2 hours:
+* Team created the final project presentation
+* Team finalized the test cases we will implement
+* Team developed a plan for the presentation itself
+
+# 4/12/2019
+## Meeting Minutes
+This team held a meeting for 3 hours:
+* Team discussed test cases that we could add
+* Team continued to work out bugs that were showing up when selecting different certain overlays
+
+
 # 4/5/2019
 ## Meeting Minutes
 This team held a meeting for 2 hours:
