@@ -6,12 +6,29 @@ This team held a meeting for 2 hours:
 * Team developed a plan for the presentation itself
 * Team discussed what our plans would be for future iterations 
 
+## Attributions
+* Conner showed test cases he prepared 
+* Trent worked on the slides and presentation plan
+* David gave input and helped to debug the test cases
+
+## Direction
+* Team will continue to prepare for the final presentation
+
 # 4/12/2019
 ## Meeting Minutes
 This team held a meeting for 3 hours:
 * Team discussed test cases that we could add
 * Team continued to work out bugs that were showing up when selecting different certain overlays
 
+## Attributions
+* All team members worked on the map debugging
+* David researched different strategies for the overlays and worked on more UI issues
+* Trent worked on communication between the overlays and the map itself
+* Conner began working on test cases and gave input on map features
+
+## Direction
+* Finalize what test cases we want to implement
+* Add ability to drop a pin and set GPS location for different areas
 
 # 4/5/2019
 ## Meeting Minutes
@@ -21,12 +38,25 @@ This team held a meeting for 2 hours:
 * Team discussed bugs we found and how to fix them. Delegated the tasks of doing so
 * Team showed problems and features of the layers feature on the map
 
+## Attributions
+* David deleted the vitals feature from the app
+* Conner updated the new AI look 
+* Trent began working on the map overlay features
+## Direction
+* Decide on specific map features we want to implement
+
 # 3/25/2019
 ## Meeting Minutes
 This team held a meeting for 2 hours:
 * Team decided on the specific user stories that we decided to implement
 * Team discussed what was feasible given the time frame 
 * Team discussed the bluetooth connectivity feature 
+
+## Attributions
+* All group members pitched in on ideas
+* A final decision on some of the hardware aspects was made
+## Direction
+* Move forward with our new plan for the ap
 
 # 3/18/2019
 ## Meeting Minutes
