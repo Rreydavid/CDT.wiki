@@ -18,7 +18,7 @@ This team held a meeting for 2 hours:
 ## Meeting Minutes
 This team held a meeting for 3 hours:
 * Team discussed test cases that we could add
-* Team continued to work out bugs that were showing up when selecting different certain overlays
+* Team continued to work out bugs that were showing up when selecting different multiple overlays at the same time
 
 ## Attributions
 * All team members worked on the map debugging
