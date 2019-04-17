@@ -4,6 +4,7 @@ This team held a meeting for 2 hours:
 * Team created the final project presentation
 * Team finalized the test cases we will implement
 * Team developed a plan for the presentation itself
+* Team discussed what our plans would be for future iterations 
 
 # 4/12/2019
 ## Meeting Minutes
