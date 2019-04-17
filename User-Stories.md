@@ -7,7 +7,7 @@ Allow GPS system to live-update coordinates into the app rather than after-the-f
 
 # Final Submission
 
-### 1: Generate useful test cases
+### 1: Generate useful test cases (complete)
 Priority: 2
 Units: 8
 Create test cases in order to test the UI functionality of the app
@@ -19,91 +19,91 @@ Must communicate with the device itself and the app
 
 # Iteration 3
 
-### 1: Medical Center Location Layer
+### 1: Medical Center Location Layer (complete)
 Priority: 2
 Units: 5
-Create the ability for the user to "drop a pin" and select a location for the medical center
+Create the ability for the user to select locations for the medical center
 
-### 2: Dog Route Location Layer
+### 2: Dog Route Location Layer (complete)
 Priority: 1
 Units: 6
 Ability for the user to see the route the dog took 
 
-### 3: Water Location Later
+### 3: Water Location Later(complete)
 Priority: 2
 Units: 5
-Create the ability for the user to "drop a pin" and select a location for the water station
+Create the ability for the user to select locations for the water station
 
-### 4: Food Center Location Layer
+### 4: Food Center Location Layer (complete)
 Priority: 2
 Units: 5
-Create the ability for the user to "drop a pin" and select a location for the food center
+Create the ability for the user to select locations for the food center
 
-### 5: Living Quarters Location Layer
+### 5: Living Quarters Location Layer (complete)
 Priority: 2
 Units: 5
-Create the ability for the user to "drop a pin" and select a location for where the living quarters are
+Create the ability for the user to select locations for where the living quarters are
 
-### 6: Map Feature Implementation
+### 6: Map Feature Implementation (complete)
 Priority: 3
 Units (Story Points): 3
 Allow Map to display features from the COC page (icons, paths, etc.)
 
-### 7: GPS Module Startup Script
+### 7: GPS Module Startup Script (complete, but scratched idea)
 Priority: 1
 Units (Story Points): 6
 Create the startup script in the raspberry pi to run the GPS module
 
-### 8: Bluetooth Connectivity
+### 8: Bluetooth Connectivity (incomplete)
 Priority: 1
 Units (Story Points): 6
 Create connection between tracking device and application device
  
 # Iteration 2
 
-### 1. GPS Module
+### 1. GPS Module (complete)
 Priority: 2
 Units (Story Points): 4
 Connect GPS Module to the operating system and ensure it's communicating correctly
 
-### 2. Sync
+### 2. Sync (complete)
 Priority: 1
 Units (Story Points): 5
 Create initial 'Sync' storyboard page and populate with fake devices
 
-### 3. Maps
+### 3. Maps (complete)
 Priority: 1
 Units (Story Points): 5
 Create initial 'Maps' storyboard page with Satellite and Hybrid views
 
-### 4. COC
+### 4. COC (complete)
 Priority: 1
 Units (Story Points): 5
 Create initial 'COC' storyboard page with options to add new COC with details
 
-### 5. Vitals
+### 5. Vitals (complete, but scratched idea)
 Priority: 1
 Units (Story Points): 5
 Create initial 'Vitals' storyboard page and populate with labels that will contain vitals information
 
 # Iteration 1
 
-### 1. Hardware
+### 1. Hardware (complete)
 Priority: 1
 Units (Story Points): 3
 Obtain compatible Raspberry Pi and compatible GPS Tracker hardware
 
-### 2. Install OS
+### 2. Install OS (complete)
 Priority: 1
 Units (Story Points): 6
 Install operating system on Raspberry Pi to enable GPS tracking
 
-### 3. Update Firmware
+### 3. Update Firmware (complete)
 Priority: 2
 Units (Story Points): 3
 Update firmware on Raspberry Pi and GPS Module
 
-### 4. Initial Code
+### 4. Initial Code (complete)
 Priority: 1
 Units (Story Points): 4
 Create initial app skeleton. Includes opening launch screen and app delegates
