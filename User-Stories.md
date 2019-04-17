@@ -2,8 +2,8 @@
 
 ### 1: Sync live GPS data with the app
 Priority: 4
-Units: 20
-Have the ability for different users to be able to get a live look in on where the dogs/other members are
+Units: 15
+Allow GPS system to live-update coordinates into the app rather than after-the-fact
 
 # Final Submission
 
@@ -44,22 +44,17 @@ Priority: 2
 Units: 5
 Create the ability for the user to "drop a pin" and select a location for where the living quarters are
 
-### 6: Live GPS Updates
-Priority: 2
-Units (Story Points): 10
-Allow GPS system to live-update coordinates into the app rather than after-the-fact
-
-### 7: Map Feature Implementation
+### 6: Map Feature Implementation
 Priority: 3
 Units (Story Points): 3
 Allow Map to display features from the COC page (icons, paths, etc.)
 
-### 8: GPS Module Startup Script
+### 7: GPS Module Startup Script
 Priority: 1
 Units (Story Points): 6
 Create the startup script in the raspberry pi to run the GPS module
 
-### 9: Bluetooth Connectivity
+### 8: Bluetooth Connectivity
 Priority: 1
 Units (Story Points): 6
 Create connection between tracking device and application device
