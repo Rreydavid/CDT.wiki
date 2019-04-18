@@ -56,7 +56,7 @@ This team held a meeting for 2 hours:
 * All group members pitched in on ideas
 * A final decision on some of the hardware aspects was made
 ## Direction
-* Move forward with our new plan for the ap
+* Move forward with our new plan for the app
 
 # 3/18/2019
 ## Meeting Minutes
