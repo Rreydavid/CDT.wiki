@@ -4,6 +4,7 @@
 Priority: 2
 Units: 15
 Allow GPS system to live-update coordinates into the app rather than after-the-fact
+* Steps - establish communication between app and user. Send lat and long into database to track location for duration of the event. Pull from database.
 
 ### 2: Create a "message board" for users on the same operation
 Priority: 4
@@ -16,11 +17,13 @@ Units: 20
 Priority: 2
 Units: 8
 Create test cases in order to test the UI functionality of the app
+* Steps - Research testing in Swift and within Xcode. Decide on specific UI elements to test.
 
 ### 2: Create ability to pull GPS data from user and use it to set locations
 Priority: 3
 Units: 10
 Must communicate with the device itself and the app
+* Steps - Have input field (or pin marker) for lat and long. Check if valid. Communicate with the map to find that lat and long. Display to user.
 
 # Iteration 3
 
@@ -28,31 +31,37 @@ Must communicate with the device itself and the app
 Priority: 2
 Units: 5
 Create the ability for the user to select locations for the medical center
+* Steps - Create new panel within model view controller. Communicate this panel with the map itself. Set locations for medical.
 
 ### 2: Dog Route Location Layer (complete)
 Priority: 1
 Units: 6
 Ability for the user to see the route the dog took 
+* Steps - Create new panel within model view controller. Communicate this panel with the map itself. Receive locations from GPS data where the dog traveled.
 
 ### 3: Water Location Later(complete)
 Priority: 2
 Units: 5
 Create the ability for the user to select locations for the water station
+* Steps - Create new panel within model view controller. Communicate this panel with the map itself. Set locations for water.
 
 ### 4: Food Center Location Layer (complete)
 Priority: 2
 Units: 5
 Create the ability for the user to select locations for the food center
+* Steps - Create new panel within model view controller. Communicate this panel with the map itself. Set locations for food.
 
 ### 5: Living Quarters Location Layer (complete)
 Priority: 2
 Units: 5
 Create the ability for the user to select locations for where the living quarters are
+* Steps - Create new panel within model view controller. Communicate this panel with the map itself. Set locations for living quarters.
 
 ### 6: Map Feature Implementation (complete)
 Priority: 3
-Units (Story Points): 3
+Units (Story Points): 8
 Allow Map to display features from the COC page (icons, paths, etc.)
+* Steps - Communicate from the panel with icons to the actual map itself. Manage logos for each type of icon/path. Display on specific lat/long.
 
 ### 7: GPS Module Startup Script (complete, but scratched idea)
 Priority: 1
