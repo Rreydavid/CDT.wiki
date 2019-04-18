@@ -9,6 +9,7 @@ Allow GPS system to live-update coordinates into the app rather than after-the-f
 ### 2: Create a "message board" for users on the same operation
 Priority: 4
 Units: 20
+Allow users to communicate within the app if on the same operation.
 * Steps - create a login and operation # for each user, store in database. Create message board itself using these credentials. Enable notifications for the user.
 
 ### 3: Bluetooth Connectivity
