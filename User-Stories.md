@@ -11,6 +11,12 @@ Priority: 4
 Units: 20
 * Steps - create a login and operation # for each user, store in database. Create message board itself using these credentials. Enable notifications for the user.
 
+### 3: Bluetooth Connectivity
+Priority: 2
+Units (Story Points): 8
+Create connection between tracking device and application device
+* Steps - establish a tracking device with bluetooth capabilities. Enable the bluetooth device to constantly track GPS data. Connect the tracking device with the app and import the GPS data. Sync the data with mapkit.
+
 # Final Submission
 
 ### 1: Generate useful test cases (complete)
@@ -67,11 +73,6 @@ Allow Map to display features from the COC page (icons, paths, etc.)
 Priority: 1
 Units (Story Points): 6
 Create the startup script in the raspberry pi to run the GPS module
-
-### 8: Bluetooth Connectivity (incomplete)
-Priority: 1
-Units (Story Points): 6
-Create connection between tracking device and application device
  
 # Iteration 2
 
