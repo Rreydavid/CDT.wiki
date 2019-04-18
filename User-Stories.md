@@ -13,7 +13,7 @@ Units: 20
 
 ### 3: Bluetooth Connectivity
 Priority: 2
-Units (Story Points): 8
+Units (Story Points): 15
 Create connection between tracking device and application device
 * Steps - establish a tracking device with bluetooth capabilities. Enable the bluetooth device to constantly track GPS data. Connect the tracking device with the app and import the GPS data. Sync the data with mapkit.
 
