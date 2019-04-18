@@ -26,8 +26,8 @@ Units: 8
 Create test cases in order to test the UI functionality of the app
 * Steps - Research testing in Swift and within Xcode. Decide on specific UI elements to test.
 
-### 2: Create ability to pull GPS data from user and use it to set locations (complete)
-Priority: 3
+### 2: Create ability to input GPS data and use it to set locations (complete)
+Priority: 1
 Units: 10
 Must communicate with the device itself and the app
 * Steps - Have input field (or pin marker) for lat and long. Check if valid. Communicate with the map to find that lat and long. Display to user.
