@@ -30,7 +30,7 @@ Create test cases in order to test the UI functionality of the app
 Priority: 1
 Units: 10
 Must communicate with the device itself and the app
-* Steps - Have input field (or pin marker) for lat and long. Check if valid. Communicate with the map to find that lat and long. Display to user.
+* Steps - Ask permission to use location from user. Pull lat and long from that location. Communicate this info with the map itself. Display to user.
 
 # Iteration 3
 
